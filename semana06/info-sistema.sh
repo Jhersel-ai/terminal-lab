@@ -34,6 +34,15 @@ case "$OPCION" in
         whoami
         id
         groups
+;;
+-d)
+        echo "=== Disco ==="
+        df -h | head -n 10
+        du -sh . 2>/dev/null || true
+        ;;
+    *)
+        echo "Opcion invalida: $OPCION" >&2
+        uso
         ;;
 esac
 
