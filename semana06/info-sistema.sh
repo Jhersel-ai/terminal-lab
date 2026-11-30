@@ -28,6 +28,12 @@ case "$OPCION" in
         head -n 5 /etc/os-release
         uptime -p
         free -h | head -n 2
+;;
+    -u)
+        echo "=== Usuario ==="
+        whoami
+        id
+        groups
         ;;
 esac
 
