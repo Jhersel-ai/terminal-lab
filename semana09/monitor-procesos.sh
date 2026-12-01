@@ -1,0 +1,15 @@
+#!/bin/bash
+# monitor-procesos.sh
+# Autor: Jhersel
+# Fecha: 2026-11-30
+# Uso: ./monitor-procesos.sh
+# Descripcion: informa procesos por consumo y por estado, y demuestra el
+# ciclo completo de lanzar y terminar un proceso.
+
+set -euo pipefail
+
+echo "=== Monitor de procesos ==="
+echo "Usuario: $USER"
+echo "Fecha: $(date)"
+echo ""
+
